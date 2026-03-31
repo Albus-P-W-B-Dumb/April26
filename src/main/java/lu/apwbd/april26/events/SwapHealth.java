@@ -28,7 +28,7 @@ public class SwapHealth extends AprilEvent {
         for (int i = 0; i < players.size(); i++) {
             Player target = players.get(i);
             double maxHealth = target.getAttribute(Attribute.GENERIC_MAX_HEALTH).getBaseValue();
-            target.setHealth(Math.min(healthValues.get(i), maxHealth));
+            target.setHealth(Math.min(Math.max(1, healthValues.get(i)), maxHealth));
         }
 
         Bukkit.broadcastMessage(Message.CUSTOM_PREFIX + "Die Herz-Anzahl von Spielern wurde getauscht!");
