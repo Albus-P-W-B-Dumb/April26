@@ -1,6 +1,5 @@
 package lu.apwbd.april26.utils;
 
-import java.util.ArrayList;
 import java.util.List;
 
 public class Paginator<T> {
@@ -24,12 +23,6 @@ public class Paginator<T> {
         int end = Math.min(start + pageSize, list.size());
 
         return list.subList(start, end);
-    }
-
-    public List<List<T>> getAllPages() {
-        List<List<T>> pages = new ArrayList<>();
-        for (int i = 0; i < getMaxPages(); i++) pages.add(getPage(i));
-        return pages;
     }
 
     public int getMaxPages() {
