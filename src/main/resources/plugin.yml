@@ -1,0 +1,17 @@
+name: April26
+authors: [Albus_P_W_B_Dumb]
+version: ${project.version}
+main: lu.apwbd.april26.April
+api-version: 1.18
+prefix: April26
+
+commands:
+  april:
+    permission: april.admin
+    permission-message: §3[§dApril26§3] §cDafür hast du keine Rechte.
+
+permissions:
+  april26.admin:
+    default: op
+  april26.ignore-events:
+    default: false
