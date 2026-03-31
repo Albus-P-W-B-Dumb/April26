@@ -32,6 +32,7 @@ public class Util {
 
     public static Material getMaterialFromStringKey(String stringKey) {
         if (JavaUtil.isNullOrEmpty(stringKey)) return null;
+
         Material material = Material.matchMaterial(stringKey);
         if (material != null && isMinecraftVanilla(material.getKey())) {
             return material;

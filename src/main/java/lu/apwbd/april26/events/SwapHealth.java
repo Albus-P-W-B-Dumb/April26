@@ -1,9 +1,9 @@
 package lu.apwbd.april26.events;
 
 import lu.apwbd.april26.datatypes.AprilEvent;
-
 import lu.apwbd.april26.utils.Message;
 import lu.apwbd.april26.utils.Util;
+
 import org.bukkit.Bukkit;
 import org.bukkit.attribute.Attribute;
 import org.bukkit.entity.Player;

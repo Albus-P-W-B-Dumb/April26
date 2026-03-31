@@ -36,14 +36,15 @@ itemBlacklist:
   - minecraft:tipped_arrow
   - minecraft:written_book
 
-randomEntities:
-  enabled: true
-  chunkLimit: 3
-  blacklist:
+entityBlacklist:
     - minecraft:ender_dragon
     - minecraft:elder_guardian
     - minecraft:giant
     - minecraft:wither
+
+randomEntities:
+  enabled: false
+  chunkLimit: 3
 
 events:
   clearInventorySlot: true

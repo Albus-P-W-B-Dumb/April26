@@ -42,7 +42,7 @@ public class AprilCommand implements TabExecutor {
 
     private static void start(CommandSender sender) {
         if (RandomizerManager.active) {
-            sender.sendMessage(Message.RED_PREFIX + "Die April Randomizer sind bereits aktiviert.");
+            sender.sendMessage(Message.RED_PREFIX + "Die Randomizer sind bereits aktiviert.");
             return;
         }
 
@@ -53,7 +53,7 @@ public class AprilCommand implements TabExecutor {
 
     private static void next(CommandSender sender) {
         if (!RandomizerManager.active) {
-            sender.sendMessage(Message.RED_PREFIX + "Die April Randomizer sind nicht aktiviert.");
+            sender.sendMessage(Message.RED_PREFIX + "Die Randomizer sind nicht aktiviert.");
             return;
         }
 
@@ -71,7 +71,7 @@ public class AprilCommand implements TabExecutor {
         if (Util.hasWrongArgumentCount(sender, args, 2)) return;
 
         if (!RandomizerManager.active) {
-            sender.sendMessage(Message.RED_PREFIX + "Die April Randomizer sind nicht aktiviert.");
+            sender.sendMessage(Message.RED_PREFIX + "Die Randomizer sind nicht aktiviert.");
             return;
         }
 
@@ -95,7 +95,7 @@ public class AprilCommand implements TabExecutor {
 
     private static void stop(CommandSender sender) {
         if (!RandomizerManager.active) {
-            sender.sendMessage(Message.RED_PREFIX + "Die April Randomizer sind nicht aktiviert.");
+            sender.sendMessage(Message.RED_PREFIX + "Die Randomizer sind nicht aktiviert.");
             return;
         }
 
@@ -133,9 +133,8 @@ public class AprilCommand implements TabExecutor {
         }
 
         if (args.length == 2 && args[0].equalsIgnoreCase("trigger")) {
-            return JavaUtil.filter(args, EventManager.enabledEvents.stream().map(AprilEvent::getName).toList());
+            return JavaUtil.filter(args, EventManager.enabledEventNames);
         }
-
         return List.of();
     }
 }

@@ -24,7 +24,7 @@ public class RandomEntityManager {
         RandomizerManager.updateMap(entitySpawns, VALID_ENTITIES, entityBlacklist);
     }
 
-    public static void validateMap() {
+    public static void validateEntityMap() {
         if (entitySpawns.values().stream().anyMatch(entityBlacklist::contains)) {
             updateEntityMap();
         }
@@ -32,7 +32,7 @@ public class RandomEntityManager {
 
     public static void updateEntityBlacklist() {
         Set<EntityType> entitySet = new HashSet<>();
-        for (String string : April.config.getStringList("randomEntities.blacklist")) {
+        for (String string : April.config.getStringList("entityBlacklist")) {
             EntityType entity = Util.getEntityFromStringKey(string);
             if (entity != null && entity.isAlive() && entity != EntityType.PLAYER) {
                 entitySet.add(entity);

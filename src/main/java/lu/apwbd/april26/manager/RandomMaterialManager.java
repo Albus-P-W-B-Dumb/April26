@@ -37,7 +37,7 @@ public class RandomMaterialManager {
         RandomizerManager.updateMap(map, VALID_MATERIAL, materialBlacklist);
     }
 
-    public static void validateMaps() {
+    public static void validateMaterialMaps() {
         for (var map : List.of(blockDrops, entityDrops, chestLoot)) {
             if (map.values().stream().anyMatch(materialBlacklist::contains)) {
                 updateMaterialMap(map);

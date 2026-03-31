@@ -12,10 +12,6 @@ public class JavaUtil {
         return string == null || string.isEmpty();
     }
 
-    public static double roundDouble(double d) {
-        return (double) Math.round(d * 2) / 2.0;
-    }
-
     public static List<String> filter(String[] args, List<String> suggestions) {
         String arg = args[args.length-1].toLowerCase(Locale.ROOT);
         return suggestions.stream()

@@ -1,8 +1,7 @@
 package lu.apwbd.april26;
 
 import lu.apwbd.april26.commands.AprilCommand;
-import lu.apwbd.april26.listener.MiscListener;
-import lu.apwbd.april26.listener.RandomizerListener;
+import lu.apwbd.april26.listener.*;
 import lu.apwbd.april26.manager.DynamicEventManager;
 import lu.apwbd.april26.manager.EventManager;
 import lu.apwbd.april26.manager.RandomMaterialManager;
@@ -47,10 +46,10 @@ public final class April extends JavaPlugin {
             RandomMaterialManager.blockDrops = ju.loadStringKeyMap("blockDrops", JsonFunctions.deserializeMaterialFromString, JsonFunctions.deserializeMaterial);
             RandomMaterialManager.entityDrops = ju.loadStringKeyMap("entityDrops", JsonFunctions.deserializeMaterialFromString, JsonFunctions.deserializeMaterial);
             RandomMaterialManager.chestLoot = ju.loadStringKeyMap("chestLoot", JsonFunctions.deserializeMaterialFromString, JsonFunctions.deserializeMaterial);
-            RandomMaterialManager.validateMaps();
+            RandomMaterialManager.validateMaterialMaps();
 
             RandomEntityManager.entitySpawns = ju.loadStringKeyMap("entitySpawns", JsonFunctions.deserializeEntityTypeFromString, JsonFunctions.deserializeEntityType);
-            RandomEntityManager.validateMap();
+            RandomEntityManager.validateEntityMap();
 
         } catch (IOException e) {
             Util.logWarning("Failed to load '%s'".formatted(DATA_FILE.getName()), e);

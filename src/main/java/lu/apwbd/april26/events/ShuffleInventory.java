@@ -31,7 +31,7 @@ public class ShuffleInventory extends AprilEvent {
             inventory.setContents(contents.toArray(new ItemStack[0]));
         }
 
-        Bukkit.broadcastMessage(Message.CUSTOM_PREFIX + "Inventare wurden neu gemischt!");
+        Bukkit.broadcastMessage(Message.CUSTOM_PREFIX + "Inventare wurden neu angeordnet!");
         return true;
     }
 }

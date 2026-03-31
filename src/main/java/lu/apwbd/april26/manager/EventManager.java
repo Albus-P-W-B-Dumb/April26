@@ -12,6 +12,7 @@ import java.util.List;
 
 public class EventManager {
     public static List<AprilEvent> enabledEvents = null;
+    public static List<String> enabledEventNames = null;
     public static final List<AprilEvent> EVENTS = List.of(
             new ClearInventorySlot(),
             new DamagePlayers(),
@@ -30,6 +31,9 @@ public class EventManager {
     public static void updateEnabledEvents() {
         enabledEvents = EventManager.EVENTS.stream()
                 .filter(AprilEvent::isEnabled)
+                .toList();
+        enabledEventNames = enabledEvents.stream()
+                .map(AprilEvent::getName)
                 .toList();
     }
 

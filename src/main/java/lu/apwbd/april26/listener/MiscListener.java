@@ -4,8 +4,8 @@ import lu.apwbd.april26.April;
 import lu.apwbd.april26.datatypes.AprilInventory;
 import lu.apwbd.april26.manager.DynamicEventManager;
 import lu.apwbd.april26.manager.ItemsInventoryManager;
-
 import lu.apwbd.april26.manager.RandomizerManager;
+
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.inventory.InventoryClickEvent;

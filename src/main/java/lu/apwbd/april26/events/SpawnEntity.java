@@ -27,10 +27,8 @@ public class SpawnEntity extends AprilEvent {
 
         for (Player player : Util.getOnlinePlayers()) {
             Collections.shuffle(entities);
-            EntityType entity = entities.get(0);
-
             Location location = player.getLocation();
-            location.getWorld().spawnEntity(location, entity);
+            location.getWorld().spawnEntity(location, entities.get(0));
         }
 
         Bukkit.broadcastMessage(Message.CUSTOM_PREFIX + "Entities wurden gespawnt!");
