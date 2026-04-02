@@ -26,6 +26,7 @@ public class JavaUtil {
         file.createNewFile();
     }
 
+    // Seconds to formatted time
     public static String getSimpleFormattedTime(long input) {
         if (input < 0) return null;
         long days = input / 86400;

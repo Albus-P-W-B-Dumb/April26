@@ -20,9 +20,9 @@ public class RandomMaterialManager {
             .toList();
 
     public static Set<Material> materialBlacklist = null;
-    public static Map<Material, Material> blockDrops = new HashMap<>();
-    public static Map<Material, Material> entityDrops = new HashMap<>();
-    public static Map<Material, Material> chestLoot = new HashMap<>();
+    public static Map<Material, Material> blockDrops = new HashMap<>(); //Original, Edited
+    public static Map<Material, Material> entityDrops = new HashMap<>(); //Original, Edited
+    public static Map<Material, Material> chestLoot = new HashMap<>(); //Original, Edited
 
     public static ItemStack getRandomItem(Material material, Map<Material, Material> map) {
         if (map.isEmpty()) updateMaterialMap(map);
