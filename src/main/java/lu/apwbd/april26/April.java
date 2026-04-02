@@ -62,6 +62,7 @@ public final class April extends JavaPlugin {
         EventManager.updateEnabledEvents();
     }
 
+    @SuppressWarnings("DataFlowIssue")
     private void registerCommands() {
         getCommand("april").setExecutor(new AprilCommand());
         getCommand("april").setTabCompleter(new AprilCommand());
